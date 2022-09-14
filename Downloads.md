@@ -1,3 +1,8 @@
+[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+
+
+
+
 All the packages are hosted on [Bintray](https://bintray.com/olga-yakovleva/RHVoice).
 
 This page contains links to the latest versions.
